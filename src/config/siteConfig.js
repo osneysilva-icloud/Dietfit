@@ -15,6 +15,18 @@ export const siteConfig = {
   // LINK CENTRALIZADO DE CHECKOUT (utilizado em todos os botões de adesão)
   checkoutUrl: "https://pay.tutora.co.mz/fcf06edfefd34360882aa1ea6b8fd6f3",
 
+  // CONFIGURAÇÃO DO META PIXEL & API DE CONVERSÕES (CAPI)
+  // Nota: O Access Token da CAPI fica apenas no servidor (.env.local / variáveis de ambiente do host)
+  metaPixel: {
+    pixelId: "2536381843554852",
+    capiEndpoint: "/api/meta-capi",
+    contentId: "dietfit-7-semanas",
+    contentName: "Programa Completo Dietfit — 7 Semanas",
+    contentCategory: "Programa de Transformação Alimentar",
+    currency: "MZN",
+    value: 397,
+  },
+
   // CONFIGURAÇÃO DO WHATSAPP
   // Substitua pelo número real de Moçambique com código de país (ex: "+258841234567" ou "258841234567")
   whatsapp: {

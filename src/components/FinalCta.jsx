@@ -1,5 +1,6 @@
 import React from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { ArrowRight, Heart } from 'lucide-react';
 
 export const FinalCta = () => {
@@ -38,6 +39,7 @@ export const FinalCta = () => {
         <div className="flex flex-col items-center justify-center max-w-md mx-auto">
           <a
             href={siteConfig.checkoutUrl}
+            onClick={() => trackInitiateCheckout('final_cta')}
             className="w-full group inline-flex items-center justify-center gap-3 px-8 py-4 sm:py-5 rounded-2xl bg-fresh text-forest font-bold text-base sm:text-lg shadow-elevated hover:bg-fresh-light active:scale-[0.98] transition-all text-center"
           >
             <span>SIM, QUERO COMEÇAR A MINHA TRANSFORMAÇÃO</span>

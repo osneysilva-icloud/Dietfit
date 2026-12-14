@@ -1,5 +1,6 @@
 import React from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { 
   CalendarDays, 
   Utensils, 
@@ -233,6 +234,7 @@ export const Solution = () => {
         <div className="mt-12 text-center">
           <a
             href={siteConfig.checkoutUrl}
+            onClick={() => trackInitiateCheckout('solution')}
             className="inline-flex items-center gap-2 text-forest font-semibold hover:text-fresh transition-colors text-sm sm:text-base group"
           >
             <span>Ver tudo o que está incluído no programa</span>

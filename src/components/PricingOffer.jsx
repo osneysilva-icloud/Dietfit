@@ -1,6 +1,7 @@
 import React from 'react';
 import trans1 from '../assets/transformations/transformation-1.jpg';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { 
   Check, 
   ArrowRight, 
@@ -130,6 +131,7 @@ export const PricingOffer = () => {
               {/* Dominant Purchase CTA Button */}
               <a
                 href={siteConfig.checkoutUrl}
+                onClick={() => trackInitiateCheckout('pricing_offer')}
                 className="w-full group mt-4 py-4 px-6 rounded-xl bg-fresh text-forest font-bold text-base sm:text-lg shadow-lg hover:bg-fresh-light active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 text-center"
               >
                 <span>GARANTIR A MINHA VAGA</span>

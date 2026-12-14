@@ -1,5 +1,6 @@
 import React from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { MousePointerClick, DownloadCloud, Sparkles, ArrowRight } from 'lucide-react';
 
 export const HowItWorks = () => {
@@ -79,6 +80,7 @@ export const HowItWorks = () => {
         <div className="text-center">
           <a
             href={siteConfig.checkoutUrl}
+            onClick={() => trackInitiateCheckout('how_it_works')}
             className="inline-flex items-center gap-2 text-sm sm:text-base font-semibold text-forest hover:text-fresh transition-colors"
           >
             <span>Quero dar o meu primeiro passo agora</span>

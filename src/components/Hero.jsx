@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { 
   Sparkles, 
   ArrowRight, 
@@ -109,6 +110,7 @@ export const Hero = () => {
             <div className="w-full max-w-md flex flex-col gap-2.5 mb-8">
               <a
                 href={siteConfig.checkoutUrl}
+                onClick={() => trackInitiateCheckout('hero')}
                 className="w-full group inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-forest text-cream font-semibold text-base sm:text-lg shadow-premium hover:bg-forest-light hover:shadow-elevated active:scale-[0.99] transition-all text-center"
               >
                 <span>QUERO COMEÇAR A MINHA TRANSFORMAÇÃO</span>

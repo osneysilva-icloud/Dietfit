@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 
 export const FaqAccordion = () => {
@@ -70,6 +71,7 @@ export const FaqAccordion = () => {
             Pronta para começar?{' '}
             <a
               href={siteConfig.checkoutUrl}
+              onClick={() => trackInitiateCheckout('faq')}
               className="text-forest font-semibold underline decoration-fresh hover:text-fresh transition-colors"
             >
               Garante a tua vaga no programa Dietfit aqui

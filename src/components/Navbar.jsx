@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { Leaf, ArrowRight, ShieldCheck } from 'lucide-react';
 
 export const Navbar = () => {
@@ -56,6 +57,7 @@ export const Navbar = () => {
 
           <a
             href={siteConfig.checkoutUrl}
+            onClick={() => trackInitiateCheckout('navbar')}
             className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-forest text-cream text-xs sm:text-sm font-semibold tracking-wide hover:bg-forest-light hover:shadow-soft active:scale-95 transition-all"
           >
             <span>Quero Começar</span>

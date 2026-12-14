@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { trackInitialPageEvents } from './utils/metaPixel';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { EmotionalConnection } from './components/EmotionalConnection';
@@ -15,6 +16,10 @@ import { FinalCta } from './components/FinalCta';
 import { Footer } from './components/Footer';
 
 export function App() {
+  useEffect(() => {
+    trackInitialPageEvents();
+  }, []);
+
   return (
     <div className="min-h-screen flex flex-col bg-cream text-charcoal">
       {/* Navigation Header */}

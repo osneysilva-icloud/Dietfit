@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackContact } from '../utils/metaPixel';
 import { MessageCircle, X } from 'lucide-react';
 
 export const FloatingWhatsApp = () => {
@@ -24,6 +25,7 @@ export const FloatingWhatsApp = () => {
       {/* Floating Action Button */}
       <a
         href={siteConfig.whatsapp.getLink()}
+        onClick={() => trackContact('whatsapp')}
         target="_blank"
         rel="noopener noreferrer"
         className="group relative flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-elevated hover:scale-105 active:scale-95 transition-all focus:outline-none focus:ring-4 focus:ring-[#25D366]/30"

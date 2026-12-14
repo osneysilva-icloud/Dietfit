@@ -1,5 +1,6 @@
 import React from 'react';
 import { siteConfig } from '../config/siteConfig';
+import { trackInitiateCheckout } from '../utils/metaPixel';
 import { BookMockup3D, VipAccessCard3D } from './BookMockup3D';
 import { 
   BookOpen, 
@@ -255,6 +256,7 @@ export const ProductStack = () => {
         <div className="text-center max-w-xl mx-auto">
           <a
             href={siteConfig.checkoutUrl}
+            onClick={() => trackInitiateCheckout('product_stack')}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-forest text-cream font-bold text-base sm:text-lg hover:bg-forest-light shadow-elevated transition-all group"
           >
             <span>QUERO GARANTIR TODOS OS EBOOKS E BÓNUS</span>
